@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(RecipeCard());
 }
 
 class RecipeCard extends StatelessWidget{
@@ -30,6 +30,19 @@ class RecipeCard extends StatelessWidget{
 
             SizedBox(height: 15,),
 
+            //Recipe name
+              Column(
+                children: [
+                  Text(
+                    'Chicken Honey Garlic',
+                    style: TextStyle(
+                      fontSize: 50,
+                      fontWeight: FontWeight.bold,
+                      color: Color.fromRGBO(51, 51, 51, 1.0),
+                    ),
+                  ),
+               ],
+              ),
 
 
             ],
