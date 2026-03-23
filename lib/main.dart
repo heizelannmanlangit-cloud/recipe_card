@@ -133,7 +133,7 @@ class RecipeCard extends StatelessWidget{
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text("• 500 g - Chicken", style: TextStyle(fontSize: 20),
+                                Text("• 500g - Chicken", style: TextStyle(fontSize: 20),
                             ),
                             Text("• 3 tablespoons - Honey", style: TextStyle(fontSize: 20),
                             ),
@@ -148,15 +148,25 @@ class RecipeCard extends StatelessWidget{
                             ),
                           ],
                         ),
+                      ],
+                    ),
 
-            ],
+                  ],
+                ),
+              ],
+            ),
+          ),
+                    floatingActionButton: FloatingActionButton(
+                      onPressed: () {},
+                      backgroundColor: Colors.white,
+                      elevation: 6,
+                      mini: true,
+                      child: const Icon(
+                      Icons.favorite,
+                      color: Colors.black,            
+            ),
+          ),
         ),
-      ],
-      ),
-      ],
-    ),
-    ),
-    ),
-    );
+      );
   }
 }  
