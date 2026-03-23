@@ -115,10 +115,46 @@ class RecipeCard extends StatelessWidget{
 
                   SizedBox(height: 20),
 
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Padding(
+                        padding: EdgeInsetsGeometry.only(left: 20),
+                        child: Text("Ingredients:", style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold),
+                      ),
+                      ),
+
+                      SizedBox(height: 15),
+
+                       Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Padding(padding: EdgeInsetsGeometry.only(left: 20),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text("• 500 g - Chicken", style: TextStyle(fontSize: 20),
+                            ),
+                            Text("• 3 tablespoons - Honey", style: TextStyle(fontSize: 20),
+                            ),
+                            Text("• 4 cloves - Garlic", style: TextStyle(fontSize: 20),
+                            ),
+                            Text("• 4 tablespoons - Soy Sauce", style: TextStyle(fontSize: 20),
+                            ),
+                            Text("• 1 teaspoon - Sesame Seeds", style: TextStyle(fontSize: 20),
+                            ),
+                              ],
+                            ),
+                            ),
+                          ],
+                        ),
+
             ],
         ),
       ],
       ),
+      ],
+    ),
     ),
     ),
     );
