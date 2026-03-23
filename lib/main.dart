@@ -45,10 +45,82 @@ class RecipeCard extends StatelessWidget{
               ),
 
 
+              SizedBox(
+                height: 15,
+              ),
+
+                //Recipe Info
+               Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.start,
+                      children: [
+                        Padding(padding: EdgeInsetsGeometry.symmetric(horizontal: 20),
+                        ),
+
+
+                        Container(
+                          width: 45,
+                          height: 45,
+                         decoration: BoxDecoration(
+                          color: Colors.green,
+                          borderRadius: BorderRadius.circular(8),
+                          ),
+                           child: Icon(Icons.timer, color: Colors.white, size: 30),
+                          ),
+                        SizedBox(width: 10),
+                        Text("Prep: 15 mins", style: TextStyle(fontSize: 20),),
+
+                         SizedBox(width: 50),
+
+
+                        Container(
+                          width: 45,
+                          height: 45,
+                         decoration: BoxDecoration(
+                          color: Colors.green,
+                          borderRadius: BorderRadius.circular(8),
+                          ),
+                           child: Icon(Icons.restaurant, color: Colors.white, size: 30),
+                          ),
+                        SizedBox(width: 10),
+                        Text("Difficulty: Easy", style: TextStyle(fontSize: 20),),
+                          
+                         
+                      ],
+                  ),
+
+                    SizedBox(height: 20),
+
+                     Row(
+                      mainAxisAlignment: MainAxisAlignment.start,
+                      children: [
+                        Padding(padding: EdgeInsetsGeometry.symmetric(horizontal: 20),
+                        ),
+
+                        Container(
+                          width: 45,
+                          height: 45,
+                         decoration: BoxDecoration(
+                          color: Colors.green,
+                          borderRadius: BorderRadius.circular(8),
+                          ),
+                           child: Icon(Icons.star, color: Colors.white, size: 30),
+                          ),
+                        SizedBox(width: 10),
+                        Text("Cook: 45 mins", style: TextStyle(fontSize: 20),),
+                      ],
+                  ),
+
+                  SizedBox(height: 20),
+
             ],
         ),
+      ],
       ),
-    )
+    ),
+    ),
     );
   }
 }  
