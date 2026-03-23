@@ -30,10 +30,12 @@ class RecipeCard extends StatelessWidget{
 
             SizedBox(height: 15,),
 
-            
+
 
             ],
         ),
       ),
+    )
     );
   }
+}  
